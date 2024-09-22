@@ -1,3 +1,0 @@
-
-***
-# Probando la wiki
