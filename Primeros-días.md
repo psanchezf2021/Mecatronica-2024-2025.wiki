@@ -1,0 +1,1 @@
+Al ser la primera página de la wiki con información y haber pasado varios días de clase, voy a combinar estos primeros días en una sola página.
