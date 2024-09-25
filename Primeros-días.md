@@ -14,7 +14,7 @@ Presentación de la asignatura
 
 Papope
 
-# Listas ordenadas
+## Listas ordenadas
 
 Estos son los puntos a seguir:
 
